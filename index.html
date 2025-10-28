@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif
+    }
+    body{
+        background:url(./i98rzu.jpg);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .form-container{
+        background:transparent;
+        box-shadow: 0px 4px 10px rgba(236, 3, 3, 0.521);
+        border-radius: 15px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        width: 100%;
+        max-width: 400px;
+        padding: 40px;
+
+    }
+
+    .form-container h2{
+        margin-bottom: 20px;;
+        text-align: center;
+        color:whitesmoke;
+    }
+    .form-group{
+        margin-bottom: 20px;
+    }
+    .form-group label{
+        display: block;
+        color: white;
+        font-size: 18px; 
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+    .form-group input{
+        width: 100%;
+        padding: 10px;
+        background: transparent;
+        border-radius: 15px;
+        color: white;
+        font-size: 18px;
+        border: 2px solid rgba(255, 0, 0, 0.498);
+    }
+    .form-group input:focus{
+        border-color: rgb(0, 0, 255);
+        border: none;
+    }
+    .submit-btn{
+        width:100%;
+        padding: 14px;
+        background: blue;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        color: white;
+        font-size: 17px;
+        font-weight: bold;
+        transition: 0.3s,ease;
+    }
+    .submit-btn:hover{
+        background: rgba(188, 13, 13, 0.668);
+    }
+</style>
+<body>
+    <div class="form-container">
+        <h2>Registration Form</h2>
+        <form action="#" method="post">
+            <div class="form-group">
+                <label for="full name">Full Name</label>
+                <input type="text" id="full name" name="full Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+                <a href="../day11/form.html" ><button id=""type="button" class="submit-btn">Sign In</button></a>
+            </div>
+            <a href="./form3_logIn.html">please log in</a>
+
+        </form>
+    </div>
+</body>
+</html>
